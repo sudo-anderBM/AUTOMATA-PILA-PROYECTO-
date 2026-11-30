@@ -129,7 +129,7 @@ static void dibujarDiagrama(const std::string& estadoActual)
     DrawText("a/aZ, b/bZ", 62, 245, 17, DARKBLUE);
     DrawText("e/e", 198, 285, 17, DARKBLUE);
     DrawText("a/a, b/b", 325, 245, 17, DARKBLUE);
-    DrawText("e/Z", 370, 285, 17, DARKBLUE);
+    DrawText("e/Z", 342, 285, 17, DARKBLUE);
 
     DrawText("q0: guardar la primera mitad", 30, 410, 18, DARKGRAY);
     DrawText("q1: comparar y sacar de la pila", 30, 440, 18, DARKGRAY);
